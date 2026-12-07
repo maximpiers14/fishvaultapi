@@ -33,7 +33,7 @@ There is an intentional IDOR, where you can find a fish with ID 6, that is not l
 ```
 | Method | Endpoint            | Description                       |
 |--------|---------------------|-----------------------------------|
-| GET    | `/api/fish/67`      | KoenKFish                         |
+| GET    | `/api/fish/6`       | KoenKFish  --> with imageFile     |
 ```
 
 ### Path Traversal
