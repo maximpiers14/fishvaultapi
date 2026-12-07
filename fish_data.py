@@ -53,7 +53,7 @@ HIDDEN_FISH = [
   {
       "id": 6,
       "name": "KoenkFish",
-      "imageFile": "none",
+      "imageFile": "https://fishvaultapi.onrender.com/assets/koenkptsd.avif",
       "description": "A fish that does not answer his emails",
       "size": 2,
       "price": 1
